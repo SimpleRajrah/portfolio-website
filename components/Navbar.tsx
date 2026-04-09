@@ -1,5 +1,4 @@
 "use client";
-
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
@@ -11,7 +10,7 @@ export default function Navbar() {
     <nav className="bg-white border-b border-gray-200 p-4 relative">
       <div className="max-w-7xl mx-auto flex items-center justify-between relative z-50">
         {/* Logo */}
-        <h1 className="text-2xl font-bold">Simple Rajrah</h1>
+        <h1 className="text-3xl font-light">Simple Rajrah</h1>
 
         {/* Desktop Links */}
 <div className="hidden md:flex space-x-6 items-center">
@@ -26,14 +25,12 @@ export default function Navbar() {
     Research
   </Link>
 
-  <Link href="/publications" className="hover:text-gray-600">
-    Publications
-  </Link>
+ 
   <Link href="/teaching" className="hover:text-gray-600">
     Teaching
   </Link>
   <Link href="/projects-engagements" className="hover:text-gray-600">
-    Projects
+    Initiatives
   </Link>
 
 
@@ -115,13 +112,7 @@ export default function Navbar() {
       Research
     </Link>
 
-    <Link
-      href="/publications"
-      onClick={() => setIsOpen(false)}
-      className="hover:text-gray-600"
-    >
-      Publications
-    </Link>
+    
 
     <Link
       href="/teaching"
@@ -135,7 +126,7 @@ export default function Navbar() {
       onClick={() => setIsOpen(false)}
       className="hover:text-gray-600"
     >
-      Project
+      Initiatives
     </Link>
 
     <Link

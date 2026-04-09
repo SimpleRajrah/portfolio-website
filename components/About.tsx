@@ -11,52 +11,79 @@ interface AboutProps {
 export default function About({ title, imageSrc, content }: AboutProps) {
   return (
     <section className="bg-white text-black w-full py-20 px-6 md:px-16">
-      {/* Desktop layout: text left, image right */}
-      <div className="hidden md:flex md:items-start md:justify-center md:space-x-12">
-        {/* Text */}
-        <div className="md:flex-1 max-w-3xl text-gray-800 leading-8">
-          <h1 className="text-5xl md:text-5xl font-serif font-light tracking-wide mb-8">
+
+      {/* ===== Desktop Layout ===== */}
+      <div className="hidden md:flex justify-center gap-16 items-start">
+
+        {/* TEXT COLUMN (boxed academic style) */}
+        <div className="w-full max-w-3xl">
+
+          {/* Title — same as Research page */}
+          <h1 className="text-4xl font-light tracking-wide mb-14">
             {title}
           </h1>
+
+          {/* Content */}
           <div
-            className="space-y-6 text-lg md:text-lg"
+            className="
+              research-content
+              text-gray-800
+              leading-8
+              space-y-6
+              text-justify
+            "
             dangerouslySetInnerHTML={{ __html: content }}
           />
         </div>
 
-        {/* Image */}
-        <div className="md:flex-shrink-0 md:w-72 md:h-96 relative shadow-lg rounded-lg overflow-hidden">
+        {/* IMAGE */}
+        <div className="relative w-72 h-[420px] flex-shrink-0 shadow-md rounded-md overflow-hidden">
           <Image
             src={imageSrc}
             alt={title}
             fill
-            sizes="25vw"
-            className="object-cover rounded-lg"
+            priority
+            sizes="300px"
+            className="object-cover object-top rounded-md"
           />
         </div>
       </div>
 
-      {/* Mobile layout: image on top, text below */}
-      <div className="md:hidden flex flex-col space-y-8">
+      {/* ===== Mobile Layout ===== */}
+      <div className="md:hidden flex flex-col items-center">
+
         {/* Image */}
-        <div className="w-64 h-80 relative mx-auto shadow-lg rounded-lg overflow-hidden">
+        <div className="relative w-60 h-[360px] shadow-md rounded-md overflow-hidden mb-10">
           <Image
             src={imageSrc}
             alt={title}
             fill
-            sizes="100vw"
-            className="object-cover rounded-lg"
+            priority
+            sizes="80vw"
+            className="object-cover object-top rounded-md"
           />
         </div>
 
-        {/* Text */}
-        <div className="max-w-md text-gray-800 leading-7 mx-auto">
-          <h1 className="text-4xl md:text-4xl font-serif font-light mb-4 text-center">
+        {/* Text Column */}
+        <div className="w-full max-w-3xl">
+
+          <h1 className="text-4xl font-light tracking-wide mb-10">
             {title}
           </h1>
-          <div className="space-y-4 text-lg" dangerouslySetInnerHTML={{ __html: content }} />
+
+          <div
+            className="
+              research-content
+              text-gray-800
+              leading-8
+              space-y-6
+              text-justify
+            "
+            dangerouslySetInnerHTML={{ __html: content }}
+          />
         </div>
       </div>
+
     </section>
   );
 }

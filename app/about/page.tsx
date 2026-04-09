@@ -11,10 +11,10 @@ export default async function AboutPage() {
     <main className="bg-white text-black">
       <Navbar />
 
-      {/* About Section with image */}
+     
       <About
         title={about.metadata.title}
-        imageSrc="/book1.jpeg" // Add your sister's photo here
+        imageSrc="/Simple.jpeg" 
         content={about.contentHtml}
       />
 

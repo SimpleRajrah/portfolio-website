@@ -1,14 +1,15 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
 interface ImageOverlayProps {
   imageSrc: string;
   title: string;
   subtitle?: string;
   ctaText?: string;
-  ctaLink?: string; // link to navigate
-  className?: string; // optional extra styling
+  ctaLink?: string;
+  className?: string;
 }
 
 export default function ImageOverlay({
@@ -19,13 +20,17 @@ export default function ImageOverlay({
   ctaLink,
   className = "",
 }: ImageOverlayProps) {
+
   const content = (
     <>
       {/* Background Image */}
-      <img
+      <Image
         src={imageSrc}
         alt={title}
-        className="w-full h-full object-cover"
+        fill
+        priority={false}
+        sizes="(max-width: 768px) 100vw, 50vw"
+        className="object-cover"
       />
 
       {/* Overlay */}
@@ -33,30 +38,31 @@ export default function ImageOverlay({
         <h2 className="text-3xl md:text-5xl font-serif font-semibold text-white mb-2">
           {title}
         </h2>
+
         {subtitle && (
-          <p className="text-lg md:text-2xl font-serif text-white mb-4">
+          <p className="text-lg md:text-xl font-serif text-white mb-4">
             {subtitle}
           </p>
         )}
+
         {ctaText && (
-          <a
-            href={ctaLink}
-            className="bg-white text-black px-6 py-2 rounded-md hover:bg-gray-200 transition"
-          >
+          <span className="bg-white text-black px-5 py-2 text-sm font-medium">
             {ctaText}
-          </a>
+          </span>
         )}
       </div>
     </>
   );
 
-  // Wrap in Link if ctaLink is provided
+  const baseStyle =
+    "relative w-full h-[320px] md:h-[420px] overflow-hidden rounded-md block";
+
   return ctaLink ? (
-    <Link href={ctaLink} scroll={false} className={`relative w-full h-96 md:h-[500px] rounded-xl overflow-hidden block ${className}`}>
+    <Link href={ctaLink} scroll={false} className={`${baseStyle} ${className}`}>
       {content}
     </Link>
   ) : (
-    <div className={`relative w-full h-96 md:h-[500px] rounded-xl overflow-hidden ${className}`}>
+    <div className={`${baseStyle} ${className}`}>
       {content}
     </div>
   );

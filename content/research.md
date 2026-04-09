@@ -4,68 +4,56 @@ title: "Research"
 
 ## Publications
 
-• **‘How the All-India Depressed Classes Women’s Conference shaped Ambedkar’s views on women’**  
-R&R at *The Historical Journal* — 2025
+Rajrah, S. (2026). ‘How the All-India Depressed Classes Women’s Conference Shaped Ambedkar’s Views on Women’. The Historical Journal. R&R.
 
-• **‘From Geneva to Philippines: Caste, race, sexuality and transnational solidarity’**  
-R&R at *Journal of Women’s History* — 2025
+Rajrah, S. (2026). ‘From Geneva to Philippines: Caste, Race, Sexuality and Transnational Solidarity’. Journal of Women’s History. R&R.
 
-• **'The subversive potential of inconsistency.'**  
-Review of *Unsettling the World: Edward Said and Political Theory* by Jeannie Morefield.  
-*Oxford New Books*, Vol.1, No.1, pp. 56–60 — 2024
+Rajrah, S. (2024). ‘The Subversive Potential of Inconsistency’. Oxford New Books 1(1): 56–60. Review of Jeannie Morefield, Unsettling the World: Edward Said and Political Theory.
 
-• **“Developing a framework of epistemic loneliness”**  
-Published in *OxPol Blog* — 2021
+Rajrah, S. (2021). ‘Developing a Framework of Epistemic Loneliness’. OxPol Blog. Available online.
 
 
 ---
 
 ## Presentations and Talks
 
-• **Small Voices of History Conference**  
-Princeton University — 2025
+‘Archival Dearth’. Center for Women’s, Gender and Queer Histories, January 29, 2026, University of Oxford.
 
-• **South Asian Studies Colloquium**  
-Harvard University — 2025
+Respondent to Iman Iftikhar, ‘Wages Against Violence: Gender, Surplus Life, and the Feminist Strike’. Oxford Work in Progress in Political Theory, February 2026, University of Oxford.
 
-• **Rutgers Anti-Caste Collective – Invited Talk**  
-Rutgers University — 2025
+‘From Geneva to the Philippines: Caste, Race, Sexuality and Transnational Solidarity’. Small Voices of History Conference, October 30 – November 1, 2025, Princeton University.
 
-• **Indigo Collective and LGBTQ Studies – Invited Talk**  
-The University of Texas at Austin — 2025
+‘From Geneva to the Philippines: Caste, Race, Sexuality and Transnational Solidarity’. Rutgers Anti-Caste Collective, November 3, 2025, Rutgers University.
 
-• **“History of Dalit and Bahujan women’s activism in India 1924–56: A historic women’s conference, Dr. Ambedkar and a text.”**  
-Association of Asian Studies Conference, Seattle — 2024
+‘From Geneva to the Philippines: Caste, Race, Sexuality and Transnational Solidarity’. South Asian Studies Colloquium, November 4, 2025, Harvard University.
 
-• **“Intellectual and political thought of Dalit and Bahujan women in the Ambedkarite movement (1924–1956).”**  
-Edinburgh–St Andrews Joint Graduate Conference in Political Theory — 2024
+‘From Geneva to the Philippines: Caste, Race, Sexuality and Transnational Solidarity’. Indigo Collective and LGBTQ Studies, November 7, 2025, University of Texas at Austin.
 
-• **“History of Dalit-Bahujan women’s activism 1924–1956: A historic women’s conference, Dr. Ambedkar and two texts.”**  
-South Asia in Transformative Times Conference, Dublin University — 2023
+‘History of Dalit-Bahujan Women’s Activism in India (1924–56): A Historic Women’s Conference, Dr. Ambedkar and a Text’. Association for Asian Studies Conference, 2024, Seattle.
 
-• **Speaker – Caste and its implications for sociologies of inequality**  
-Hosted by the International Inequalities Institute and the British Sociological Association — 2023
+‘Intellectual and Political Thought of Dalit-Bahujan Women in the Ambedkarite Movement (1924–1956)’. Edinburgh–St Andrews Joint Graduate Conference in Political Theory, 2024.
 
-• **“Epistemic loneliness”**  
-Oxford Political Theory Graduate Conference — 2021
+‘History of Dalit-Bahujan Women’s Activism (1924–1956): A Historic Women’s Conference, Dr. Ambedkar and Two Texts’. South Asia in Transformative Times Conference, 2023, Dublin University.
 
-• **Guest Speaker**  
-High Commission of India, London — Talk on the philosophical contributions of Dr. B.R. Ambedkar — 2021
+‘Caste and Its Implications for Sociologies of Inequality’. International Inequalities Institute and British Sociological Association Event, 2023, London School of Economics and Political Science.
 
-• **“Epistemic loneliness, decolonization and demise of critical theory”**  
-British Association of South Asian Studies Annual Conference — 2020
+Respondent to Jeannie Morefield, ‘Unsettling the World: Edward Said and Political Theory’. Oxford Political Theory Workshop, March 6, 2023, University of Oxford.
 
-• **“Love in the university space: Politics of perception, performance and location”**  
-European Feminist Research Conference, University of Göttingen — 2018
+Respondent to Mario Aguiriano, ‘A Critique of Political Ontology’. Oxford Work in Progress in Political Theory, 2022, University of Oxford.
 
-• **Guest Speaker**  
-British Parliament — Speech on Dr. B.R. Ambedkar’s feminist contributions — 2018
+‘Epistemic Loneliness’. Oxford Political Theory Graduate Conference, 2021, University of Oxford.
 
-• **“Love and the politics of performance, perception and location”**  
-Gender and Sexuality in Student Politics (GOSSIP) — 2017
+Guest Speaker, ‘The Philosophical Contributions of Dr. B.R. Ambedkar’. High Commission of India, 2021, London.
 
-• **“Raising feminist consciousness – Pandita Ramabai, a gendered subject of colonialism”**  
-Annual Festival, Department of History, Kamala Nehru College — 2016
+‘Epistemic Loneliness, Decolonization and the Demise of Critical Theory’. British Association of South Asian Studies Annual Conference, 2020.
 
-• **“Ha Joon Chang’s Kicking Away the Ladder theory and its critique as a development strategy in historical perspective.”**  
-King’s College London Delhi Summer School — 2014
+‘Love in the University Space: Politics of Perception, Performance and Location’. European Feminist Research Conference, 2018, University of Göttingen.
+
+Guest Speaker, ‘Dr. B.R. Ambedkar’s Feminist Contributions’. British Parliament, 2018, London.
+
+‘Love and the Politics of Performance, Perception and Location’. Gender and Sexuality in Student Politics (GOSSIP), 2017.
+
+‘Raising Feminist Consciousness: Pandita Ramabai as a Gendered Subject of Colonialism’. Annual Festival, Department of History, 2016, Kamala Nehru College.
+
+‘Ha-Joon Chang’s “Kicking Away the Ladder”: A Critique as a Development Strategy in Historical Perspective’. King’s College London Delhi Summer School, 2014, King’s College London.
+

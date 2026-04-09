@@ -2,7 +2,7 @@
 import React from "react";
 
 export const Card: React.FC<React.PropsWithChildren<{ className?: string }>> = ({ children, className }) => (
-  <div className={`bg-white border rounded-lg p-4 ${className}`}>{children}</div>
+  <div className={`bg-white p-4 ${className}`}>{children}</div>
 );
 
 export const CardContent: React.FC<React.PropsWithChildren<{ className?: string }>> = ({ children, className }) => (

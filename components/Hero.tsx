@@ -20,48 +20,34 @@ export default function Hero({
         {/* ===== Intro Section ===== */}
         <div className="max-w-full md:max-w-5xl mx-auto mb-14">
           {/* Hero Title */}
-          <h1 className="text-3xl md:text-4xl font-serif font-semibold leading-snug mb-5 text-center md:text-left">
-            {heroTitle}
+          <h1 className="text-lg font-light leading-snug mb-5 text-center md:text-left">
+            {heroSubtitle}
           </h1>
 
           {/* Hero Subtitle */}
-          <p className="text-lg md:text-xl text-gray-700 font-serif font-light leading-relaxed text-center md:text-left">
-            {heroSubtitle}
-          </p>
+          
         </div>
 
         {/* ===== Portfolio Grid ===== */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          
           <ImageOverlay
-            imageSrc="/book1.jpeg"
-            title="About"
-            ctaLink="about" // nav section
-            />
-          <ImageOverlay
-            imageSrc="/book1.jpeg"
+            imageSrc="/researches.png"
             title="Research"
             ctaLink="research" // nav section
             />
+          
           <ImageOverlay
-            imageSrc="/book1.jpeg"
-            title="Publications"
-            ctaLink="publications" // nav section
-            />
-          <ImageOverlay
-            imageSrc="/book1.jpeg"
+            imageSrc="/teaching-banner.jpeg"
             title="Teaching"
             ctaLink="teaching" // nav section
             />
             <ImageOverlay
-            imageSrc="/book1.jpeg"
-            title="Projects & Engagements"
+            imageSrc="/initiative-banner.png"
+            title="Initiatives"
             ctaLink="projects-engagements" // nav section
             />
-            <ImageOverlay
-            imageSrc="/book1.jpeg"
-            title="Resume"
-            ctaLink="resume" // nav section
-            />
+            
         </div>
 
       </div>

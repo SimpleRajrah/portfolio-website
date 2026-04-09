@@ -4,42 +4,78 @@ import ProjectsEngagements from "@/components/ProjectsEngagements";
 import { getMarkdownContent } from "@/lib/markdown";
 
 export default async function ProjectsPage() {
-  // Fetch markdown
   const markdownData = await getMarkdownContent("projects.md");
 
-  // Split contentHtml by top-level headings (H1)
-  const projectSections = markdownData.contentHtml.split(/<h1.*?>/).filter(Boolean);
+  // Split markdown by H1 headings
+  const projectSections =
+    markdownData.contentHtml
+      .split(/<h1[^>]*>/)
+      .filter(Boolean);
+
+  const normalize = (str: string) =>
+    str.toLowerCase().replace(/\./g, "").trim();
 
   const projects = projectSections.map((sectionHtml) => {
-    // Extract title from <h1> tag
+    // Extract title
     const matchTitle = sectionHtml.match(/^(.*?)<\/h1>/);
     const title = matchTitle ? matchTitle[1].trim() : "Untitled";
 
-    // Remove the title from description
-    const description = sectionHtml.replace(/^(.*?)<\/h1>/, "").trim();
+    // Remove title from content
+    let description = sectionHtml.replace(/^(.*?)<\/h1>/, "").trim();
 
-    // Assign images and links
+    // Convert "Link: URL URL" → clickable links
+    description = description.replace(
+      /Link:\s*((https?:\/\/[^\s]+)(\s+https?:\/\/[^\s]+)*)/g,
+      (_, urls) => {
+        return urls
+          .split(/\s+/)
+          .map(
+            (url: string) =>
+              `<a href="${url}" target="_blank" rel="noopener noreferrer" class="underline hover:text-black">${url}</a>`
+          )
+          .join("<br/>");
+      }
+    );
+
     let images: string[] = [];
     let link = { type: "", url: "#" };
     let isForum = false;
 
-    switch (title) {
-      case "CARE":
-        images = ["/book1.jpeg"];
-        link = { type: "Instagram", url: "https://instagram.com" };
+    const key = normalize(title);
+
+    switch (key) {
+      case "care":
+        images = ["/care.jpeg"];
+        link = {
+          type: "Instagram",
+          url: "https://www.instagram.com/care_educate/",
+        };
         break;
-      case "Oxford South Asia Society":
-        images = ["/book1.jpeg"];
-        link = { type: "Website", url: "https://oxfordsouthasiasociety.com" };
+
+      case "oxford south asian society":
+        images = ["/oxford.jpeg"];
+        link = {
+          type: "Website",
+          url: "https://www.instagram.com/oxfordsas/",
+        };
         break;
-      case "Oxford South Asian Forum Conferences":
-        images = ["/book1.jpeg","/book1.jpeg","/book1.jpeg","/book1.jpeg"];
+
+      case "oxford south asian ambedkar forum":
+        images = [
+          "/oxford-asia.jpeg",
+          "/south-asia.jpeg",
+          
+        ];
         link = { type: "Posters", url: "#" };
         isForum = true;
         break;
-      case "Public Feelings":
-        images = [];
-        link = { type: "", url: "#" };
+
+      case "public feelings magazine":
+        images = ["/public-feeling.jpeg"];
+        link = {
+          type: "Magazine",
+          url: "https://www.instagram.com/publicfeelingsmag",
+        };
         break;
     }
 
@@ -47,9 +83,13 @@ export default async function ProjectsPage() {
   });
 
   return (
-    <main className="bg-white text-black">
+    <main className="bg-white text-black min-h-screen flex flex-col">
       <Navbar />
-      <ProjectsEngagements projects={projects} />
+
+      <div className="flex-grow">
+        <ProjectsEngagements projects={projects} />
+      </div>
+
       <Footer />
     </main>
   );

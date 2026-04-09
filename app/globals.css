@@ -147,7 +147,6 @@
 .research-content em {
   font-style: italic;
 }
-#__next_feedback_widget,
-div[aria-label="feedback"] {
-  display: none !important;
+body {
+  font-family: Garamond, "EB Garamond", "Times New Roman", serif;
 }

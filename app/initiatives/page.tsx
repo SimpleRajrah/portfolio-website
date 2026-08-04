@@ -66,7 +66,7 @@ export default async function ProjectsPage() {
           "/south-asia.jpeg",
           
         ];
-        link = { type: "Posters", url: "#" };
+        link = { type: "Posters", url: "https://www.instagram.com/oxsaaf?igsh=YXZhNTN6cXV4c2F1" };
         isForum = true;
         break;
 
@@ -90,7 +90,7 @@ export default async function ProjectsPage() {
         <ProjectsEngagements projects={projects} />
       </div>
 
-      <Footer />
+     
     </main>
   );
 }

@@ -6,21 +6,18 @@ interface ResumeProps {
 
 export default function Resume({ title, description, pdfLink }: ResumeProps) {
   return (
-    <section className="bg-white text-black w-full flex-1 py-20 px-6 md:px-16">
-      <div className="max-w-3xl mx-auto text-center space-y-8">
-        {/* Page Title */}
-        <h1 className="text-4xl md:text-5xl font-serif font-light tracking-wide mb-6">
+    <section className="bg-white text-black w-full px-6 md:px-12 pt-20 pb-8 min-h-[calc(100vh-64px)]">
+      <div className="max-w-7xl md:max-w-5xl mx-auto text-left">
+        <h1 className="text-xl md:text-5xl font-serif font-light tracking-wide mb-6">
           {title}
         </h1>
 
-        {/* Optional Description */}
         {description && (
           <p className="text-gray-800 leading-8 text-lg md:text-xl">
             {description}
           </p>
         )}
 
-        {/* Download Resume Button */}
         <a
           href={pdfLink}
           download

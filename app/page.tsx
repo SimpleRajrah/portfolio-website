@@ -17,7 +17,7 @@ export default async function Home() {
         heroCta={home.metadata.hero_cta}
       />
 
-      <Footer />
+    
     </main>
   );
 }

@@ -12,7 +12,7 @@ export default function PublicationsPage() {
         <Publications />
       </div>
 
-      <Footer />
+  
     </main>
   );
 }

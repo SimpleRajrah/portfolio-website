@@ -35,9 +35,9 @@ export default function ImageOverlay({
 
       {/* Overlay */}
       <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-center px-6">
-        <h2 className="text-3xl md:text-5xl font-serif font-semibold text-white mb-2">
-          {title}
-        </h2>
+        <h2 className="text-2xl md:text-3xl font-serif font-medium text-white mb-2">
+  {title}
+</h2>
 
         {subtitle && (
           <p className="text-lg md:text-xl font-serif text-white mb-4">

@@ -19,10 +19,10 @@ export default function ProjectsEngagements({
   return (
     <section className="bg-white text-black">
 
-      {/* ================= BANNER ================= */}
+  
       <div className="relative w-full h-[45vh] md:h-[55vh] overflow-hidden">
 
-        {/* IMAGE */}
+  
         <img
           src="/initiative-banner.png"
           alt="Projects and Engagements"
@@ -34,10 +34,10 @@ export default function ProjectsEngagements({
           "
         />
 
-        {/* Overlay */}
+  
         <div className="absolute inset-0 bg-black/35" />
 
-        {/* Heading */}
+
         <div className="absolute inset-0 flex items-center justify-center px-6 text-center">
           <h1 className="
             text-white
@@ -52,7 +52,6 @@ export default function ProjectsEngagements({
         </div>
       </div>
 
-      {/* ================= PROJECT SECTIONS ================= */}
       <div className="max-w-6xl mx-auto px-6 py-20 space-y-28">
         {projects.map((project, index) => {
           const hasMultipleImages = project.images.length > 1;
@@ -66,7 +65,6 @@ export default function ProjectsEngagements({
 
               <div className="grid md:grid-cols-2 gap-14 items-start">
 
-                {/* IMAGE */}
                 {project.images.length > 0 && (
                   <div className="order-1 md:order-2">
 
@@ -97,7 +95,6 @@ export default function ProjectsEngagements({
                   </div>
                 )}
 
-                {/* TEXT */}
                 <div
                   className="
                     order-2 md:order-1
@@ -114,7 +111,6 @@ export default function ProjectsEngagements({
                 />
               </div>
 
-              {/* LINK */}
               {project.link.type && (
                 <a
                   href={project.link.url}

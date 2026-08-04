@@ -13,4 +13,4 @@ I have teaching experience in theory of politics, feminist theory, political phi
 
 
 
-You can contact me via email: simplerajrah@gmail.com
+You can contact me via email: simple.rajrah@politics.ox.ac.uk

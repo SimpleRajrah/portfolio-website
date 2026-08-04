@@ -17,7 +17,7 @@ export default async function TeachingPage() {
         />
       </div>
 
-      <Footer />
+     
     </main>
   );
 }

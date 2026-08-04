@@ -15,7 +15,7 @@ export default async function ResearchPage() {
         content={research.contentHtml}
       />
 
-      <Footer />
+   
     </main>
   );
 }

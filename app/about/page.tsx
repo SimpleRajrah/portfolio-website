@@ -18,7 +18,7 @@ export default async function AboutPage() {
         content={about.contentHtml}
       />
 
-      <Footer />
+     
     </main>
   );
 }
